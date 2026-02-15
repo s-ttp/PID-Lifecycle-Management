@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Initiator",
+    "email": "initiator@demo.com",
+    "password_hash": "$2b$12$y9mdtbHfhWfpfXQ4.wwIK.tj.0Y.GTxSJq/A/H7SgsMbGfNesgKyW",
+    "role": "initiator",
+    "department": "IT"
+  },
+  {
+    "id": 2,
+    "name": "Bob ProjectManager",
+    "email": "pm@demo.com",
+    "password_hash": "$2b$12$5fyly6FJOx/WCMNmbr3gG.vgSpcISl.gMoYbbrvP6dPJlF3/B11rK",
+    "role": "pm",
+    "department": "IT"
+  },
+  {
+    "id": 3,
+    "name": "Carol Manager",
+    "email": "manager@demo.com",
+    "password_hash": "$2b$12$3nRDz1FHyp2A2cZqeLdw.OeZRzMgspDBswIjMEI8j4E0jKXgLZig6",
+    "role": "dept_manager",
+    "department": "IT"
+  },
+  {
+    "id": 4,
+    "name": "David HRManager",
+    "email": "hr@demo.com",
+    "password_hash": "$2b$12$DOZFhBHtn9EdzX8.D/dczOykfYFV.urAs8qxpfrgPE9z/k1fUJNo2",
+    "role": "hr",
+    "department": "HR"
+  },
+  {
+    "id": 5,
+    "name": "Eve FinanceOfficer",
+    "email": "finance@demo.com",
+    "password_hash": "$2b$12$WFshPxYsYwDJqbM8df2k6.1/1NEclvLfm.I7eScY7MDYQK5n7CtpW",
+    "role": "finance",
+    "department": "Finance"
+  },
+  {
+    "id": 6,
+    "name": "Frank EPMOLead",
+    "email": "epmo@demo.com",
+    "password_hash": "$2b$12$4IcPxm2/P1BcH8bvxZp.Cu86pAsHN95mfxX67t7YIpcrzhi6q.WXC",
+    "role": "epmo",
+    "department": "EPMO"
+  },
+  {
+    "id": 7,
+    "name": "Grace QMCChair",
+    "email": "qmc@demo.com",
+    "password_hash": "$2b$12$s8K1nJdJHIKIiOyWUAhRbuW/aBIAzdkhExwLtR/u721TCAxXiM8VG",
+    "role": "qmc",
+    "department": "QMC"
+  }
+]
